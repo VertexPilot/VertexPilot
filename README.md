@@ -21,7 +21,7 @@
 </p>
 
 ---
-
+<!-- 
 ## 🧑‍🚀 About Me
 
 I'm an ICT undergraduate at the **University of Vavuniya**, passionate about Game Development, Programming, and 3D Technologies.
@@ -45,7 +45,7 @@ My primary goal is to become a **Gameplay Programmer**, with a strong interest i
 - 3D Modelling & Visualization
 - Independent Game Development Projects
 
----
+--- -->
 <!-- 
 ## 🛠️ Tech Stack
 
