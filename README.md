@@ -46,7 +46,7 @@ My primary goal is to become a **Gameplay Programmer**, with a strong interest i
 - Independent Game Development Projects
 
 ---
-
+<!-- 
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
@@ -67,7 +67,7 @@ My primary goal is to become a **Gameplay Programmer**, with a strong interest i
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,html,css,js"/>
 </p>
 
----
+--- -->
 
 ## 🚀 My Projects
 
